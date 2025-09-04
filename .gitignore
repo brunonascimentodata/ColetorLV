@@ -1,10 +1,30 @@
+# Python
 __pycache__/
-*.pyc
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+.eggs/
+
+# Virtual env
 .venv/
 venv/
 ENV/
+
+# IDE
+.vscode/
+.idea/
+
+# Build / dist
 build/
 dist/
 *.spec
+
+# Arquivos gerados
 *.xlsx
 *.csv
+*.log
+
+# SO
+.DS_Store
+Thumbs.db
